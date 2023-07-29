@@ -1,5 +1,3 @@
-# Fast Fourier Transform (FFT)
-
 ## Overview
 FFT (Fast Fourier Transform) is an efficient algorithm used to compute the Discrete Fourier Transform (DFT) and its inverse. The DFT is a mathematical operation that converts a signal from the time domain to the frequency domain. This transformation is widely used in signal processing, image processing, audio analysis, and various other applications.
 
