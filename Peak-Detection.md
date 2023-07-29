@@ -1,5 +1,3 @@
-# Peak Detection
-
 ## Overview
 The Peak Detection Algorithm is a method used to identify significant peaks or spikes in a dataset, often in the context of signal processing, data analysis, or spectral analysis. Peaks represent local maxima that stand out from the surrounding data points and are of particular interest for further analysis.
 
